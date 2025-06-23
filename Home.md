@@ -118,7 +118,7 @@ You'll need to make the following sub-directories in `{project_dir}`:
 > * You probably don't need 24 hours and 50GB of memory, so set those to something more reasonable like 5 hours with 10GB for now.
 3. To open a terminal in your Xfce session, click `Applications` --> `Terminal Emulator`.
 4. To open Freeview, the standard FreeSurfer visualization tool, simply type: `freeview` in the terminal.
-5. You should now see a GUI that looks like this: ![empty freeview screen](https://github.com/samhutch511/kanwisher_lab_fmri/tree/main/tutorial_figures/empty_freeview.png)
+5. You should now see a GUI that looks like this: ![empty freeview screen](https://github.com/samhutch511/kanwisher_lab_fmri/blob/main/tutorial_figures/empty_freeview.png)
 
 #### Visualizing "in the volume"
 
